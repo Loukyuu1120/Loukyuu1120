@@ -1,20 +1,30 @@
-<p><img src="./banner.png" width="100%" alt="Loukyuu"></p>
+<p><a href="https://github.com/Loukyuu1120/Loukyuu1120/blob/main/banner.png"><img src="https://cdn.jsdelivr.net/gh/Loukyuu1120/Loukyuu1120@7f710e0846c045c4d8ac0896cf5816c38f16f75c/banner.png" width="100%" alt="Loukyuu · 点击查看海边黄昏原图"></a></p>
 
-<p>你好，我是 <strong>Loukyuu</strong>。我喜欢折腾家庭影院，写的工具大多来自自己追番时遇到的小麻烦。</p>
+你好，我是 **Loukyuu**。喜欢追番，也喜欢折腾家庭影院。从把新番放进 Emby，到换台设备接着看，这里是我给自己写的工具。
 
-<h2>🌸 项目精选</h2>
+## 🌸 项目精选
 
-<h3><a href="https://github.com/Loukyuu1120/115-Hyper">115Hyper</a>　·　把 115 网盘接进 Emby</h3>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>☁️ <a href="https://github.com/Loukyuu1120/115-Hyper">115Hyper</a></h3>
+<p><strong>把 115 网盘接进 Emby</strong></p>
+<p>影片留在云端，NAS 只存 STRM 和媒体信息。播放时通过 302 跳转从 115 直接拉流，省下家里的上行带宽。</p>
+<p><code>Emby</code> <code>STRM</code> <code>302</code></p>
+<a href="https://loukyuu1120.github.io/115-Hyper/">阅读文档</a> · <a href="https://github.com/Loukyuu1120/115-Hyper">部署示例</a> · <a href="https://github.com/Loukyuu1120/115-Hyper/issues">反馈</a>
+</td>
+<td width="50%" valign="top">
+<h3>🎧 <a href="https://github.com/Loukyuu1120/mpv_config">mpv_config</a></h3>
+<p><strong>换台设备，接着上集看</strong></p>
+<p>用 Hills 调起 mpv 追番时，我发现 Emby 没记住播放进度。于是写了个 Lua 脚本，把进度同步回 Emby。</p>
+<p><code>Lua</code> <code>mpv</code> <code>Emby</code></p>
+<a href="https://github.com/Loukyuu1120/mpv_config#readme">脚本与用法</a>
+</td>
+</tr>
+</table>
 
-<p>影片留在云端，NAS 只保存 STRM 和媒体信息。选好片子后，播放器通过 302 跳转直接从 115 拉流，省下家里的上行带宽。</p>
+## 🌙 社区项目 · Forks
 
-<p><a href="https://loukyuu1120.github.io/115-Hyper/">阅读文档 ↗</a>　 · 　<a href="https://github.com/Loukyuu1120/115-Hyper">部署示例</a>　 · 　<a href="https://github.com/Loukyuu1120/115-Hyper/issues">反馈问题</a></p>
-
-<h3><a href="https://github.com/Loukyuu1120/mpv_config">mpv_config</a>　·　让 mpv 记住上次看到哪儿</h3>
-
-<p>用 Hills 调起 mpv 追番时，我发现 Emby 没记住播放进度。于是写了个 Lua 脚本，把进度同步回 Emby，换台设备也能接着看。</p>
-
-<h2>🌙 社区项目 <small>· Forks</small></h2>
 
 <p>🟣　<strong><a href="https://github.com/Loukyuu1120/uosc_danmaku">uosc_danmaku</a></strong>　用 uosc 在 mpv 里加载弹弹play 弹幕。</p>
 <p>🔵　<strong><a href="https://github.com/Loukyuu1120/cloudpan189-share">cloudpan189-share</a></strong>　把天翼云盘分享链接整理成 WebDAV 目录。</p>
