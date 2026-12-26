@@ -1,6 +1,8 @@
-<p><a href="https://github.com/Loukyuu1120/Loukyuu1120/blob/main/banner.png"><img src="https://cdn.jsdelivr.net/gh/Loukyuu1120/Loukyuu1120@7f710e0846c045c4d8ac0896cf5816c38f16f75c/banner.png" width="100%" alt="Loukyuu · 点击查看海边黄昏原图"></a></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Loukyuu1120/Loukyuu1120@bcd91f23e9edbb1ad83dd6efe443890f3187d4f3/hero-dark.svg"><img src="https://cdn.jsdelivr.net/gh/Loukyuu1120/Loukyuu1120@bcd91f23e9edbb1ad83dd6efe443890f3187d4f3/hero-light.svg" width="880" alt="Loukyuu · Home Cinema · ACGN ｜ Lua · Emby · mpv · STRM"></picture>
 
-你好，我是 **Loukyuu**。喜欢追番，也喜欢折腾家庭影院。从把新番放进 Emby，到换台设备接着看，这里是我给自己写的工具。
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Loukyuu1120/Loukyuu1120@bcd91f23e9edbb1ad83dd6efe443890f3187d4f3/typing-dark.svg"><img src="https://cdn.jsdelivr.net/gh/Loukyuu1120/Loukyuu1120@bcd91f23e9edbb1ad83dd6efe443890f3187d4f3/typing-light.svg" width="450" alt="Nyaa(=・ω・=) 这里是 Loukyuu！ / Meow( · ω · ) ~ here is Loukyuu!"></picture>
+
+> 喜欢追番，也喜欢折腾家庭影院。这里放着我从整理片库到追番续播时用的小工具。
 
 ## 🌸 项目精选
 
