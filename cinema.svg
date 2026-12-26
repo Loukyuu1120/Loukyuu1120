@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="56" viewBox="0 0 960 56" role="img" aria-label="Loukyuu Cinema · 11:20 / 24:00">
+<style>
+.eq path {transform-origin:center;transform-box:fill-box;animation:pulse 1.3s ease-in-out infinite alternate}
+.eq path:nth-child(2n){animation-delay:-.7s;animation-duration:.8s}
+.eq path:nth-child(3n){animation-delay:-.35s;animation-duration:1.1s}
+@keyframes pulse{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){.eq path{animation:none}}
+</style>
+<defs><linearGradient id="g"><stop stop-color="#aca1ff"/><stop offset="1" stop-color="#ffa5bf"/></linearGradient></defs>
+<path fill="#171933" d="M0 0H960V56H0Z"/>
+<g stroke="#ffa5bf" stroke-width="3" stroke-linecap="round" class="eq"><path d="M24 23v10"/><path d="M30 16v24"/><path d="M36 20v16"/><path d="M42 14v28"/><path d="M48 22v12"/></g>
+<text x="67" y="34" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="16" letter-spacing="3" fill="#fff2ff">LOUKYUU CINEMA</text>
+<path stroke="#4e5275" stroke-width="4" d="M265 28H777"/><path stroke="url(#g)" stroke-width="4" d="M265 28h242v.1"/><circle cx="507" cy="28" r="5" fill="#ffb4cb"/>
+<text x="936" text-anchor="end" y="34" font-family="Consolas,monospace" font-size="17" fill="#dad8f7">11:20 / 24:00</text>
+</svg>
